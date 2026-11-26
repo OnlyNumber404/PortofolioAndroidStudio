@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "606516122163",
+    "project_id": "portofolioandoridstudio",
+    "storage_bucket": "portofolioandoridstudio.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:606516122163:android:cf2da0f2255b0b4b250946",
+        "android_client_info": {
+          "package_name": "com.example.portofolio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXoMDB1qwxksr3zEO8YBCPL9YTJqd1YFk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -27,6 +27,11 @@ import androidx.navigation.compose.rememberNavController
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.Text
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.res.painterResource
@@ -52,15 +57,20 @@ class MainActivity : ComponentActivity() {
 fun PortofolioAppNavigation(){
     val navController = rememberNavController()
 
+    var profile by remember { mutableStateOf(ProfileData()) }
+    // Fetch Firestore
+    LaunchedEffect(Unit) {
+        profile = fetchProfile(fallback = profile)
+    }
     NavHost(navController = navController , startDestination = "welcome") {
         composable("welcome") {
             WelcomeScreen(navController)
         }
         composable("Home"){
-            HomeScreen(navController)
+            HomeScreen(navController,profile)
         }
         composable("About"){
-            AboutScreen(navController)
+            AboutScreen(navController,profile)
         }
     }
 
