@@ -6,12 +6,12 @@ import com.google.firebase.firestore.firestore
 import kotlinx.coroutines.tasks.await
 
 data class ProfileData(
-    val name: String = "",
-    val role: String = "",
-    val professionalSummary: String = "",
-    val contact: String = "",
-    val work: String = "",
-    val location: String = ""
+    val name: String = "Nama",
+    val role: String = "Role",
+    val professionalSummary: String = "PorfessionalSummary",
+    val contact: String = "Contact",
+    val work: List<String> = listOf("https://github.com"),
+    val location: List<String> = listOf("Location")
 )
 suspend fun fetchProfile(
     fallback: ProfileData = ProfileData()
@@ -32,8 +32,8 @@ suspend fun fetchProfile(
                 role = snapshot.getString("role") ?: fallback.role,
                 professionalSummary = snapshot.getString("professionalSummary") ?: fallback.professionalSummary,
                 contact = snapshot.getString("contact") ?: fallback.contact,
-                work = snapshot.getString("work") ?: fallback.work,
-                location = snapshot.getString("location") ?: fallback.location
+                work = snapshot.get("work") as? List<String> ?: fallback.work,
+                location = snapshot.get("location") as? List<String> ?: fallback.location
             )
         } else {
             fallback

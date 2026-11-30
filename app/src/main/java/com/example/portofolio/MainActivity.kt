@@ -72,6 +72,15 @@ fun PortofolioAppNavigation(){
         composable("About"){
             AboutScreen(navController,profile)
         }
+        composable("Work"){
+            WorkScreen(navController, profile)
+        }
+        composable("Location"){
+            LocationScreen(navController, profile)
+        }
+        composable("Contact"){
+            ContactScreen(navController, profile)
+        }
     }
 
 }

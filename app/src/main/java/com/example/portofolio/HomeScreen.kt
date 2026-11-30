@@ -60,10 +60,10 @@ fun HomeScreen(
     navController: NavController? = null,
     profile: ProfileData = ProfileData(),
     onMenuClick: () -> Unit = {},
-    onContactClick: () -> Unit = {},
-    onWorkClick: () -> Unit = {},
+    onContactClick: () -> Unit = { navController?.navigate("Contact") },
+    onWorkClick: () -> Unit = { navController?.navigate("Work") },
     onAboutClick: () -> Unit = {navController?.navigate("About")},
-    onLocationClick: () -> Unit = {}
+    onLocationClick: () -> Unit = { navController?.navigate("Location") }
 ) {
 
 //    Gradient color
