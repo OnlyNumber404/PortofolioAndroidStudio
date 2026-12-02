@@ -12,7 +12,6 @@ import androidx.compose.material.icons.automirrored.outlined.ArrowBack
 import androidx.compose.material.icons.outlined.Business
 import androidx.compose.material.icons.outlined.LocationOn
 import androidx.compose.material.icons.outlined.Public
-import androidx.compose.material.icons.outlined.Schedule
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -101,8 +100,7 @@ fun LocationScreen(
                     LocationInfoCard(
                         icon = Icons.Outlined.LocationOn,
                         title = "City / Region",
-                        detail = profile.location.get(0)
-
+                        detail = profile.location.getOrNull(0) ?: "City / Region"
                     )
 
                     Spacer(modifier = Modifier.height(16.dp))
@@ -110,18 +108,15 @@ fun LocationScreen(
                     LocationInfoCard(
                         icon = Icons.Outlined.Business,
                         title = "Base / Office",
-                        detail = profile.location.get(1)
+                        detail = profile.location.getOrNull(1) ?: "Base / Office"
                     )
-
-                    Spacer(modifier = Modifier.height(16.dp))
-
 
                     Spacer(modifier = Modifier.height(16.dp))
 
                     LocationInfoCard(
                         icon = Icons.Outlined.Public,
                         title = "Availability",
-                        detail = profile.location.get(2)
+                        detail = profile.location.getOrNull(2) ?: "Available Worldwide"
                     )
 
                     Spacer(modifier = Modifier.height(24.dp))

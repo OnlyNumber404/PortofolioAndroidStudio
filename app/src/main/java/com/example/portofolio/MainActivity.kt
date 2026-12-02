@@ -87,11 +87,17 @@ fun PortofolioAppNavigation(){
 
 @Composable
 fun WelcomeScreen(navController: NavController){
+    LaunchedEffect(Unit) {
+        kotlinx.coroutines.delay(2000L)
+        navController.navigate("Home") {
+            popUpTo("welcome") { inclusive = true }
+        }
+    }
+
     Box(
         modifier = Modifier
             .fillMaxSize()
             .background(Color(0xFF2391FF))
-            .clickable { navController.navigate("Home") }
             .padding(top = 24.dp , bottom = 24.dp)
     ){
         //Text

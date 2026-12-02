@@ -97,7 +97,7 @@ fun WorkScreen(
 
                     // 1. Website-Builder-With-AI-Vibe-Code-
                     ProjectCard(
-                        link = "https://github.com/OnlyNumber404/Website-Builder-With-AI-Vibe-Code-",
+                        link = profile.work.getOrNull(0) ?: "",
                         icon = Icons.Outlined.SmartToy,
                         title = "NexaWeb.ai Website Builder",
                         category = "AI & Web Tools",
@@ -109,7 +109,7 @@ fun WorkScreen(
 
                     // 2. SistemBroadcastWhastApp---Vibe-Code
                     ProjectCard(
-                        link = "https://github.com/OnlyNumber404/SistemBroadcastWhastApp---Vibe-Code",
+                        link = profile.work.getOrNull(1) ?: "",
                         icon = Icons.Outlined.Computer,
                         title = "WhatsApp Broadcast Pro",
                         category = "Full-Stack Automation",
@@ -121,7 +121,7 @@ fun WorkScreen(
 
                     // 3. ProjectWeb
                     ProjectCard(
-                        link = "https://github.com/OnlyNumber404/ProjectWeb",
+                        link = profile.work.getOrNull(2) ?: "",
                         icon = Icons.Outlined.Web,
                         title = "Portfolio V1",
                         category = "Portfolio Web",
@@ -133,7 +133,7 @@ fun WorkScreen(
 
                     // 4. Learn-API-Weather-Web
                     ProjectCard(
-                        link = "https://github.com/OnlyNumber404/Learn-API-Weather-Web",
+                        link = profile.work.getOrNull(3) ?: "",
                         icon = Icons.Outlined.Web,
                         title = "Weather Dashboard",
                         category = "Web Development",
@@ -145,7 +145,7 @@ fun WorkScreen(
 
                     // 5. MiniERP
                     ProjectCard(
-                        link = "https://github.com/OnlyNumber404/MiniERP",
+                        link = profile.work.getOrNull(4) ?: "",
                         icon = Icons.Outlined.Computer,
                         title = "MiniERP",
                         category = "Financial Systems",
@@ -157,7 +157,7 @@ fun WorkScreen(
 
                     // 6. HLGYM
                     ProjectCard(
-                        link = "https://github.com/OnlyNumber404/HLGYM",
+                        link = profile.work.getOrNull(5) ?: "",
                         icon = Icons.Outlined.PhoneAndroid,
                         title = "HLGYM Membership App",
                         category = "Desktop Application",
@@ -169,7 +169,7 @@ fun WorkScreen(
 
                     // 7. website-personal
                     ProjectCard(
-                        link = "https://github.com/OnlyNumber404/website-personal",
+                        link = profile.work.getOrNull(6) ?: "",
                         icon = Icons.Outlined.Code,
                         title = "Personal Website Learning",
                         category = "Learning Project",

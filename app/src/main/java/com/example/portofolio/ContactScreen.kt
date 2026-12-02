@@ -94,7 +94,7 @@ fun ContactScreen(
                         .verticalScroll(rememberScrollState())
                         .padding(horizontal = 24.dp, vertical = 28.dp)
                 ) {
-                    // Profile Header (Avatar, Name, Role)
+                    // Profile Header
                     Column(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalAlignment = Alignment.CenterHorizontally
@@ -145,56 +145,56 @@ fun ContactScreen(
                     )
 
                     Spacer(modifier = Modifier.height(16.dp))
-
+//                    instagram
                     SocialCard(
                         title = "Instagram",
-                        handle = "@agustinus_denny",
-                        url = "https://instagram.com",
+                        handle = profile.contact.getOrNull(0)?.get("name") ?: "",
+                        url = profile.contact.getOrNull(0)?.get("url") ?: "https://instagram.com",
                         icon = Icons.Outlined.Share
                     )
 
                     Spacer(modifier = Modifier.height(14.dp))
-
+//                    Linkedin
                     SocialCard(
                         title = "LinkedIn",
-                        handle = "Agustinus Denny Tjandra",
-                        url = "https://linkedin.com",
+                        handle = profile.contact.getOrNull(1)?.get("name") ?: "",
+                        url = profile.contact.getOrNull(1)?.get("url") ?: "https://linkedin.com",
                         icon = Icons.Outlined.Language
                     )
 
                     Spacer(modifier = Modifier.height(14.dp))
-
+//                    Tiktok
                     SocialCard(
                         title = "TikTok",
-                        handle = "@onlynumber404",
-                        url = "https://tiktok.com",
+                        handle = profile.contact.getOrNull(2)?.get("name") ?: "",
+                        url = profile.contact.getOrNull(2)?.get("url") ?: "https://tiktok.com",
                         icon = Icons.Outlined.Share
                     )
 
                     Spacer(modifier = Modifier.height(14.dp))
-
+//                    Threads
                     SocialCard(
                         title = "Threads",
-                        handle = "@agustinus_denny",
-                        url = "https://threads.net",
+                        handle = profile.contact.getOrNull(3)?.get("name") ?: "",
+                        url = profile.contact.getOrNull(3)?.get("url") ?: "https://threads.net",
                         icon = Icons.Outlined.Share
                     )
 
                     Spacer(modifier = Modifier.height(14.dp))
-
+//                    Github
                     SocialCard(
                         title = "GitHub",
-                        handle = "OnlyNumber404",
-                        url = "https://github.com/OnlyNumber404",
+                        handle = profile.contact.getOrNull(4)?.get("name") ?: "",
+                        url = profile.contact.getOrNull(4)?.get("url") ?: "https://github.com",
                         icon = Icons.Outlined.Language
                     )
 
                     Spacer(modifier = Modifier.height(14.dp))
-
+//                    Email
                     SocialCard(
                         title = "Email",
-                        handle = profile.contact.ifBlank { "denny@example.com" },
-                        url = "mailto:${profile.contact.ifBlank { "denny@example.com" }}",
+                        handle = profile.contact.getOrNull(5)?.get("name") ?: "",
+                        url = profile.contact.getOrNull(5)?.get("url") ?: "",
                         icon = Icons.Outlined.Email
                     )
 
